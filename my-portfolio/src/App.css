@@ -1,0 +1,22 @@
+h1{
+    font-size: larger;
+    margin-bottom: 2%;
+
+}
+
+.header{
+    margin: auto;
+    text-align: center;
+}
+
+.links{
+    text-decoration: none;
+    justify-content: space-between;
+    padding: 5px;
+
+
+
+}
+a:hover {
+    background: #f8df71;
+}
